@@ -1,1 +1,0 @@
-# Siem-soc-detection-lab
