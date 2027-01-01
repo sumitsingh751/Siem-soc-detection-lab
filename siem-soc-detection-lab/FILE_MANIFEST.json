@@ -1,0 +1,172 @@
+[
+  {
+    "path": ".gitignore",
+    "size_bytes": 154,
+    "sha256": "1d225f9ff6f7128090f8024c55b4f16d92b52b468f93ec08b31b7255db2cb08a"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 9145,
+    "sha256": "f7a63371040d232dce655dbaa78637ea00731bc6129a202bc4716eb9030a269f"
+  },
+  {
+    "path": "SECURITY.md",
+    "size_bytes": 584,
+    "sha256": "61e0243b1bb19129b444ca24e7fc28d1370692ed8a3727da715619ca08289bd2"
+  },
+  {
+    "path": "configs/suricata/README.md",
+    "size_bytes": 1085,
+    "sha256": "a054829379d4fb9e1aefeb7228b953a75bcc6b79f6a1c13a31802fb08e1ca3d4"
+  },
+  {
+    "path": "configs/wazuh/README.md",
+    "size_bytes": 1170,
+    "sha256": "2c85763d5057b9ddf36b5117c94d70664e99b416b93f49209e6cacc46fd8f6eb"
+  },
+  {
+    "path": "configs/wazuh/fim-directories.xml",
+    "size_bytes": 223,
+    "sha256": "b69373ef8600373810e257134050a465801e448f1c6cf4b3270d19826fde4848"
+  },
+  {
+    "path": "configs/wazuh/suricata-eve-localfile.xml",
+    "size_bytes": 226,
+    "sha256": "03d687f28a751246c9ce58c6a0ca73e848cedda48caf182c48b6f1af1f775e52"
+  },
+  {
+    "path": "docs/REPORT_REVIEW.md",
+    "size_bytes": 810,
+    "sha256": "e2e1df46a89aa99b9496c54c64b40d461441fc5661a8e9a6c61b5eaa91526362"
+  },
+  {
+    "path": "docs/images/INDEX.md",
+    "size_bytes": 2955,
+    "sha256": "843c673e21e0cdcbbfdb892743ac4965cc9bab4c322ef43d80a23ff065a29ba1"
+  },
+  {
+    "path": "docs/images/architecture/lab-architecture.png",
+    "size_bytes": 93658,
+    "sha256": "9474cac14fa3d7db82525b477beee7ed93aa8cec9610dee3a2ec66c2e4083a99"
+  },
+  {
+    "path": "docs/images/architecture/soc-workflow.png",
+    "size_bytes": 39807,
+    "sha256": "f478ee1c8d8beb1f5e543fb7da036f103afe90df8b18ff870b48302f12bd95e9"
+  },
+  {
+    "path": "docs/images/infrastructure/wazuh-version-banner.png",
+    "size_bytes": 81825,
+    "sha256": "72b4c0e37898086e9fbdb18f1b497ce39aa1b7c502b19a5e5911fc89fc57591b"
+  },
+  {
+    "path": "docs/images/scenario-01-ssh/01-ssh-rule-5760-events.png",
+    "size_bytes": 159133,
+    "sha256": "bb4c6dee5e8954e269ee8cdce8ef1630e755f8575e482f70216d7e2f5c9e2beb"
+  },
+  {
+    "path": "docs/images/scenario-01-ssh/02-ssh-rule-5760-details.png",
+    "size_bytes": 115719,
+    "sha256": "8fd43c758aa2caf6e26449884be458252b564c2f2b6f7bc2316e56cd90524e5a"
+  },
+  {
+    "path": "docs/images/scenario-02-fim/01-fim-rule-553-deletion-events.png",
+    "size_bytes": 176489,
+    "sha256": "0ed2f3cd3f68b3f5fe67cf85c888561f4f26ac62174c1961cca266be5cff3e57"
+  },
+  {
+    "path": "docs/images/scenario-02-fim/02-fim-rule-553-deletion-details.png",
+    "size_bytes": 112332,
+    "sha256": "f6ea48ffc35200be79ef222f528afdd6c28c98c7d13baddc7c62ce49513e739a"
+  },
+  {
+    "path": "docs/images/scenario-02-fim/03-fim-rule-554-creation-details.png",
+    "size_bytes": 101984,
+    "sha256": "a021caf0271361a830f0c857c0c4fd3250d4cad09a759ccb8c7f7a06b6fdf7d8"
+  },
+  {
+    "path": "docs/images/scenario-02-fim/04-fim-rule-550-modification-alert.png",
+    "size_bytes": 575978,
+    "sha256": "f43a8e84b4577b8fd83bbd522cf9e6d4fa3ca6390d71f1a046cf292f2dc5c687"
+  },
+  {
+    "path": "docs/images/scenario-03-accounts/01-account-rule-5902-events.png",
+    "size_bytes": 88103,
+    "sha256": "85c6ce5f405da116cacfe0e05047f61a434e61334a6e4d6ea86afebeaa75a4f8"
+  },
+  {
+    "path": "docs/images/scenario-03-accounts/02-soc-labuser-rule-5902-details.png",
+    "size_bytes": 117157,
+    "sha256": "293bc75c1c63e019d470bc9a18201a6ad9bb8665684c4371af9be1235fe05c52"
+  },
+  {
+    "path": "docs/images/scenario-03-accounts/03-sshd-rule-5902-details.png",
+    "size_bytes": 116518,
+    "sha256": "ed60104144d838a648747359c212270ac6a8d6ca50a42f7e886f11dfead5ce57"
+  },
+  {
+    "path": "docs/images/scenario-03-accounts/04-soc-labuser-rule-5901-group-event.png",
+    "size_bytes": 703243,
+    "sha256": "57ca5d0a84c871edbd49bd82bfcdc36bdf5f6dd78133732867de8c69236876fd"
+  },
+  {
+    "path": "docs/images/scenario-04-sudo/01-sudo-rule-5402-events.png",
+    "size_bytes": 161109,
+    "sha256": "f3a896f3df299c0867e6e5efb62a3b3dda87da47ae3e163f8e856f713ec21a0e"
+  },
+  {
+    "path": "docs/images/scenario-04-sudo/02-sudo-rule-5402-details.png",
+    "size_bytes": 123772,
+    "sha256": "2a9f0329ff1a7858499388e9060d30c6452b901e52a42049fd9a22ced7d315ce"
+  },
+  {
+    "path": "docs/images/scenario-05-port-scan/01-port-scan-dashboard-980-hits.png",
+    "size_bytes": 153024,
+    "sha256": "570564b11425670e470cf88d836ec1729e21975deba188bd34fab8f8d778eef0"
+  },
+  {
+    "path": "docs/images/scenario-05-port-scan/02-port-scan-rule-86601-event-list.png",
+    "size_bytes": 107615,
+    "sha256": "a426832501ea5964490f5db63205d2d8f50913bf63d4f74ac1b31d1358799e72"
+  },
+  {
+    "path": "docs/images/scenario-05-port-scan/03-port-scan-expanded-alert.png",
+    "size_bytes": 105182,
+    "sha256": "330d09c1bbf76d11efdb98926106849635130e773a896113116cf9bfaee1f2d3"
+  },
+  {
+    "path": "docs/images/scenario-06-cron/01-cron-test-entry-terminal.png",
+    "size_bytes": 160369,
+    "sha256": "5afe41dc6fd3d8c27ecd54fd6a5cd9e94ee835c8c9c7811acef7190068604fc6"
+  },
+  {
+    "path": "docs/images/scenario-06-cron/02-cron-rule-554-file-add-events.png",
+    "size_bytes": 165575,
+    "sha256": "f0c18fff5df6d177f73c9c5bdbcb591e01d833b7d246ebda8520ad6473b6e0a6"
+  },
+  {
+    "path": "docs/images/scenario-06-cron/03-cron-rule-554-expanded-details.png",
+    "size_bytes": 100893,
+    "sha256": "3ce44e2132e6972dc378667c27b1cef2d89f9c041612148555f2369d6efd9100"
+  },
+  {
+    "path": "docs/images/scenario-06-cron/04-cron-rule-553-file-delete-events.png",
+    "size_bytes": 112786,
+    "sha256": "03b859f615db1808d65893bcdc9ac50b617e9610bc174a381712251f9837e9eb"
+  },
+  {
+    "path": "docs/report/SIEM_SOC_Detection_Lab_Clean_Professional.docx",
+    "size_bytes": 5284405,
+    "sha256": "af56f6243d6c81bd1c0032a15e0f78a953dbd6e21ca03f8e44db5c4caa04f7a6"
+  },
+  {
+    "path": "scripts/check-ubuntu-desktop.sh",
+    "size_bytes": 701,
+    "sha256": "044adb6056891c8d95f19848511bccefa0c2cd251149bb17514f6993e1a14d59"
+  },
+  {
+    "path": "scripts/check-wazuh-server.sh",
+    "size_bytes": 702,
+    "sha256": "7f61e4c1c6c6ff812592b380b22623895868a8f3211ff1b2da493cdf9fdd3c0c"
+  }
+]

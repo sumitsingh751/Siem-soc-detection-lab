@@ -1,0 +1,5 @@
+<!-- Merge these directory entries into the existing <syscheck> section. -->
+<syscheck>
+  <directories realtime="yes">/home/person2/fim-test</directories>
+  <directories realtime="yes">/etc/cron.d</directories>
+</syscheck>
