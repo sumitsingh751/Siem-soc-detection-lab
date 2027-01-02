@@ -139,16 +139,3 @@ siem-soc-detection-lab/
     ├── check-ubuntu-desktop.sh
     └── check-wazuh-server.sh
 ```
-
-## Before making the repository public
-
-The editable report is included in `docs/report/`. Two values in that report still need independent confirmation before public release:
-
-1. **Rule 550 `size_before`:** the report table currently says `10 → 55`; the original screenshot may read `18 → 55`. Confirm the original `size_before` value from the Wazuh alert record before relying on it.
-2. **`sshd` UID:** the report currently shows `128`, but the screenshot is not fully clear. Confirm on Ubuntu Desktop with `id sshd` and update the report if necessary.
-
-Do not upload the original unredacted 74-page setup PDF. Some source pages contain credential-bearing setup information. This package contains selected screenshots extracted from the edited report, not the original PDF.
-
-## Responsible use
-
-This project is for education and authorised testing. Do not run the included test commands against systems you do not own or have permission to assess. Review screenshots and files before public release to ensure they do not expose credentials, private keys, tokens or unrelated personal data.
